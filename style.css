@@ -1,22 +1,29 @@
 /* Pastel Violet: #864584 | #A856A5 | #BA77B7 | #CB99C9 | #DCBBDB | #EDDDED | #FFFEFF | Charcoal #2F2A33 */
 body { margin: 0; font-family: Georgia, serif; background-color: #FFFEFF; color: #2F2A33; line-height: 1.7; }
-.top { background-color: #864584; color: white; text-align: center; padding: 50px 20px; }
+.top { background-color: #864584; color: white; text-align: center; padding: 50px 20px; display: block; }
 .top h1 { margin: 0; font-size: 40px; letter-spacing: 3px; }
 .tagline { margin: 8px 0 20px 0; color: #EDDDED; font-style: italic; }
-.menu { background-color: #2F2A33; text-align: center; padding: 12px; }
-.menu a { color: #DCBBDB; text-decoration: none; margin: 0 14px; text-transform: uppercase; font-size: 13px; letter-spacing: 1px; }
+.menu { background-color: #2F2A33; text-align: center; padding: 12px; display: block; }
+.menu a { color: #DCBBDB; text-decoration: none; margin: 0 12px; text-transform: uppercase; font-size: 13px; letter-spacing: 1px; }
 .menu a:hover { color: #CB99C9; }
-.box { margin: 30px 10%; padding: 25px 30px; background-color: #EDDDED; border-left: 6px solid #A856A5; }
+.box { margin: 30px 10%; padding: 25px 30px; background-color: #EDDDED; border-left: 6px solid #A856A5; display: block; }
 h2 { color: #864584; font-size: 24px; margin-top: 0; }
+h3 { color: #A856A5; }
 p { font-size: 16px; }
 a { color: #A856A5; }
+figure { margin: 0 0 15px 0; }
+figcaption { font-size: 14px; font-style: italic; color: #864584; margin-top: 6px; }
+img { border: 3px solid #A856A5; max-width: 100%; }
 table { width: 100%; border-collapse: collapse; background-color: white; }
 th, td { border: 1px solid #DCBBDB; padding: 10px; text-align: left; }
 th { background-color: #2F2A33; color: #DCBBDB; }
 ol { list-style-type: upper-roman; background-color: white; padding: 12px 30px; }
 li { margin: 6px 0; }
+details { background-color: white; padding: 10px 14px; margin-top: 12px; border: 1px solid #DCBBDB; }
+summary { color: #864584; font-weight: bold; cursor: pointer; }
 dt { color: #A856A5; font-weight: bold; margin-top: 10px; }
 dd { margin: 2px 0 0 20px; }
+audio, video, iframe { display: block; margin: 10px 0 20px 0; max-width: 100%; }
 .btn { display: inline-block; background-color: #A856A5; color: white; text-decoration: none; padding: 10px 22px; border: none; border-radius: 20px; margin: 10px 6px 0 0; cursor: pointer; font-size: 15px; font-family: Georgia, serif; }
 .top .btn { background-color: #FFFEFF; color: #864584; font-weight: bold; }
 .btn:hover { background-color: #864584; }
@@ -26,5 +33,5 @@ dd { margin: 2px 0 0 20px; }
 .contact-form label { display: block; margin-top: 12px; font-weight: bold; color: #864584; }
 .contact-form input, .contact-form select, .contact-form textarea { width: 100%; padding: 9px; margin-top: 5px; border: 1px solid #BA77B7; font-family: Georgia, serif; font-size: 15px; box-sizing: border-box; }
 .contact-form textarea { height: 100px; }
-.footer { background-color: #2F2A33; color: #CB99C9; text-align: center; padding: 20px; font-size: 14px; }
+.footer { background-color: #2F2A33; color: #CB99C9; text-align: center; padding: 20px; font-size: 14px; display: block; }
 .footer p { margin: 4px; }

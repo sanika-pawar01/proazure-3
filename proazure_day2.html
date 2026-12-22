@@ -7,126 +7,135 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="top">
+    <header class="top">
         <h1>ProAzure</h1>
         <p class="tagline">Software Solutions Pvt. Ltd. &mdash; Building Digital Solutions Through Technology</p>
         <a class="btn" href="#contact">Get in touch</a>
-    </div>
-    <div class="menu">
+    </header>
+    <nav class="menu">
         <a href="#story">Story</a>
         <a href="#services">Services</a>
         <a href="#process">Process</a>
         <a href="#stack">Tech Stack</a>
+        <a href="#media">Media</a>
         <a href="#contact">Contact</a>
-    </div>
-    <div class="box" id="story">
-        <h2>Our Story</h2>
-
-<img src="https://images.jdmagicbox.com/comp/pune/b3/020pxx20.xx20.220309035901.j5b3/catalogue/proazure-software-solutions-pvt-ltd-wagholi-pune-software-companies-9qlmtg0xns.jpg" alt="ProAzure Software Solutions" width="300">
-        <p>ProAzure Software Solutions Pvt. Ltd. is a technology-focused company providing modern software and digital solutions.</p>
-        <p>We work on web development, Android applications, cloud computing and emerging technologies.</p>
-        <p>Our mission is to help businesses grow through reliable technology and smooth digital transformation.</p>
-    </div>
-    <div class="box" id="services">
-        <h2>Services</h2>
-        <table>
-            <tr>
-                <th>No.</th>
-                <th>Service</th>
-                <th>Technology</th>
-                <th>What it covers</th>
-            </tr>
-            <tr>
-                <td>1</td>
-                <td>Full Stack Web Development</td>
-                <td>HTML, CSS, JavaScript</td>
-                <td>Websites and web applications.</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Android Development</td>
-                <td>Java, Firebase</td>
-                <td>Mobile applications.</td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Cloud Computing</td>
-                <td>AWS</td>
-                <td>Cloud-based solutions.</td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Data Science</td>
-                <td>Python</td>
-                <td>Analysing and understanding data.</td>
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>Custom Software</td>
-                <td>Java, Python</td>
-                <td>Software built for business needs.</td>
-            </tr>
-        </table>
-    </div>
-    <div class="box" id="process">
-        <h2>Our Process</h2>
-        <ol>
-            <li>Understand Requirements</li>
-            <li>Plan the Application</li>
-            <li>Design the User Interface</li>
-            <li>Develop the Project</li>
-            <li>Test the Application</li>
-            <li>Deploy the Application</li>
-        </ol>
-    </div>
-    <div class="box" id="stack">
-        <h2>Tech Stack</h2>
-        <dl>
-            <dt>HTML</dt>
-            <dd>Builds the structure of webpages.</dd>
-            <dt>CSS</dt>
-            <dd>Designs and styles webpages.</dd>
-            <dt>JavaScript</dt>
-            <dd>Makes websites interactive.</dd>
-            <dt>Java</dt>
-            <dd>Used for software and Android development.</dd>
-            <dt>Python</dt>
-            <dd>Used for automation, AI and data science.</dd>
-        </dl>
-    </div>
-    <div class="box" id="contact">
-        <h2>Contact</h2>
-        <p><b>Company:</b> ProAzure Software Solutions Pvt. Ltd.</p>
-        <p><b>Website:</b> www.proazuresoft.com</p>
-        <p>
-            <a class="btn" href="https://www.proazuresoft.com/" target="_blank">Visit Website</a>
-            <a class="btn" href="https://github.com/" target="_blank">Explore GitHub</a>
-        </p>
-        <form class="contact-form">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" placeholder="Enter your full name" required>
-            <label for="email">Email Address</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" placeholder="Enter your phone number">
-            <label for="subject">Subject</label>
-            <select id="subject">
-                <option>Select Subject</option>
-                <option>Web Development</option>
-                <option>Android Development</option>
-                <option>Cloud Computing</option>
-                <option>General Enquiry</option>
-            </select>
-            <label for="message">Message</label>
-            <textarea id="message" placeholder="Write your message here"></textarea>
-            <button type="submit" class="btn">Submit</button>
-            <button type="reset" class="btn btn-reset">Reset</button>
-        </form>
-    </div>
-    <div class="footer">
-        <p>ProAzure Software Solutions Pvt. Ltd.</p>
-        <p>Learn | Build | Innovate</p>
+    </nav>
+    <main>
+        <section class="box" id="story">
+            <h2>Our Story</h2>
+            <figure>
+                <img src="https://images.jdmagicbox.com/comp/pune/b3/020pxx20.xx20.220309035901.j5b3/catalogue/proazure-software-solutions-pvt-ltd-wagholi-pune-software-companies-9qlmtg0xns.jpg" alt="ProAzure Software Solutions" width="300">
+                <figcaption>ProAzure Software Solutions Pvt. Ltd.</figcaption>
+            </figure>
+            <p>ProAzure Software Solutions Pvt. Ltd. is a technology-focused company providing modern software and digital solutions.</p>
+            <p>We work on web development, Android applications, cloud computing and emerging technologies.</p>
+            <p>Our mission is to help businesses grow through reliable technology and smooth digital transformation.</p>
+        </section>
+        <aside class="box">
+            <h2>Quick Facts</h2>
+            <p><b>Focus areas:</b> Web, Android, Cloud, Data Science</p>
+            <p><b>Website:</b> www.proazuresoft.com</p>
+        </aside>
+        <section class="box" id="services">
+            <h2>Services</h2>
+            <table>
+                <tr><th>No.</th><th>Service</th><th>Technology</th><th>What it covers</th></tr>
+                <tr><td>1</td><td>Full Stack Web Development</td><td>HTML, CSS, JavaScript</td><td>Websites and web applications.</td></tr>
+                <tr><td>2</td><td>Android Development</td><td>Java, Firebase</td><td>Mobile applications.</td></tr>
+                <tr><td>3</td><td>Cloud Computing</td><td>AWS</td><td>Cloud-based solutions.</td></tr>
+                <tr><td>4</td><td>Data Science</td><td>Python</td><td>Analysing and understanding data.</td></tr>
+                <tr><td>5</td><td>Custom Software</td><td>Java, Python</td><td>Software built for business needs.</td></tr>
+            </table>
+        </section>
+        <section class="box" id="process">
+            <h2>Our Process</h2>
+            <ol>
+                <li>Understand Requirements</li>
+                <li>Plan the Application</li>
+                <li>Design the User Interface</li>
+                <li>Develop the Project</li>
+                <li>Test the Application</li>
+                <li>Deploy the Application</li>
+            </ol>
+            <details>
+                <summary>What happens after deployment?</summary>
+                <p>We monitor the application, fix issues quickly and plan updates based on user feedback.</p>
+            </details>
+        </section>
+        <section class="box" id="stack">
+            <h2>Tech Stack</h2>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Builds the structure of webpages.</dd>
+                <dt>CSS</dt>
+                <dd>Designs and styles webpages.</dd>
+                <dt>JavaScript</dt>
+                <dd>Makes websites interactive.</dd>
+                <dt>Java</dt>
+                <dd>Used for software and Android development.</dd>
+                <dt>Python</dt>
+                <dd>Used for automation, AI and data science.</dd>
+            </dl>
+        </section>
+        <section class="box" id="media">
+            <h2>Media</h2>
+            <h3>Audio and Video</h3>
+            <button class="btn" onclick="playBoth()">Play Audio and Video</button>
+            <button class="btn btn-reset" onclick="pauseBoth()">Pause</button>
+            <audio id="audio">
+                <source src="media/proazure-intro.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <video id="video" muted width="480">
+                <source src="media/proazure-intro.mp4" type="video/mp4">
+                <track kind="subtitles" src="media/proazure-intro.vtt" srclang="en" label="English" default>
+                Your browser does not support the video element.
+            </video>
+            <h3>Watch on YouTube</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/ktoYUycRXTA?si=nFvTL90WMrR1JFmN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        <article class="box" id="contact">
+            <h2>Contact</h2>
+            <p><b>Company:</b> ProAzure Software Solutions Pvt. Ltd.</p>
+            <p>
+                <a class="btn" href="https://www.proazuresoft.com/" target="_blank">Visit Website</a>
+                <a class="btn" href="https://github.com/" target="_blank">Explore GitHub</a>
+            </p>
+            <form class="contact-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+                <label for="subject">Subject</label>
+                <select id="subject">
+                    <option>Select Subject</option>
+                    <option>Web Development</option>
+                    <option>Android Development</option>
+                    <option>Cloud Computing</option>
+                    <option>General Enquiry</option>
+                </select>
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Write your message here"></textarea>
+                <button type="submit" class="btn">Submit</button>
+                <button type="reset" class="btn btn-reset">Reset</button>
+            </form>
+        </article>
+    </main>
+    <footer class="footer">
+        <p>ProAzure Software Solutions Pvt. Ltd. | Learn | Build | Innovate</p>
         <p>&copy; 2026 ProAzure. All Rights Reserved.</p>
-    </div>
+    </footer>
+    <script>
+        function playBoth() {
+            document.getElementById('audio').play();
+            document.getElementById('video').play();
+        }
+        function pauseBoth() {
+            document.getElementById('audio').pause();
+            document.getElementById('video').pause();
+        }
+    </script>
 </body>
 </html>
