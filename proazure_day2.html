@@ -20,6 +20,14 @@
         <a href="#media">Media</a>
         <a href="#contact">Contact</a>
     </nav>
+    <!-- Text marquee: moves left, slower -->
+    <div class="marquee">
+        <div class="marquee-track"><span>Web Development</span><span>Android Apps</span><span>Cloud Computing</span><span>Data Science</span><span>Custom Software</span><span>Web Development</span><span>Android Apps</span><span>Cloud Computing</span><span>Data Science</span><span>Custom Software</span></div>
+    </div>
+    <!-- Text marquee: moves right, slowest -->
+    <div class="marquee">
+        <div class="marquee-track reverse"><span>Learn HTML</span><span>Learn CSS</span><span>Learn JavaScript</span><span>Learn Java</span><span>Learn Python</span><span>Learn HTML</span><span>Learn CSS</span><span>Learn JavaScript</span><span>Learn Java</span><span>Learn Python</span></div>
+    </div>
     <main>
         <section class="box" id="story">
             <h2>Our Story</h2>
@@ -31,10 +39,26 @@
             <p>We work on web development, Android applications, cloud computing and emerging technologies.</p>
             <p>Our mission is to help businesses grow through reliable technology and smooth digital transformation.</p>
         </section>
+        <section class="box">
+            <h2>Technologies We Use</h2>
+            <div class="marquee logos">
+                <div class="marquee-track"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkGUsGU4Eth7yWUBwPI0RKK8FD1rfxI4uPCa4jCSXXxQ&s=10" alt="HTML"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvv7OXR4OWVoTsA_JfzIyagYHwBAhwVQkiwiA0vpFigw&s=10" alt="CSS"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQgcMHFcN7ukZjF6n9P9gOhSD8pBc1tyS4qCDxMYZHA&s=10" alt="JavaScript"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcb23G6r9sA5yaIxZu6EMykMRWJJn8TdyB701ZX8U63Q&s=10" alt="Python"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkGUsGU4Eth7yWUBwPI0RKK8FD1rfxI4uPCa4jCSXXxQ&s=10" alt="HTML"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvv7OXR4OWVoTsA_JfzIyagYHwBAhwVQkiwiA0vpFigw&s=10" alt="CSS"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQgcMHFcN7ukZjF6n9P9gOhSD8pBc1tyS4qCDxMYZHA&s=10" alt="JavaScript"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcb23G6r9sA5yaIxZu6EMykMRWJJn8TdyB701ZX8U63Q&s=10" alt="Python"></div>
+            </div>
+        </section>
+        <section class="box" id="gallery">
+            <h2>Highlights</h2>
+            <div class="slider">
+                <img class="slide active" src="https://i.pinimg.com/1200x/ca/6c/45/ca6c45a5c112f7e251eacc17a5dc08cb.jpg" alt="Web development">
+                <img class="slide" src="https://i.pinimg.com/1200x/ef/2e/89/ef2e89843232aa2e4bfbe702ea5d4d6f.jpg" alt="Android applications">
+                <img class="slide" src="https://i.pinimg.com/1200x/fb/55/49/fb5549459bd751077e806bbe55681e51.jpg" alt="Cloud and data science">
+                <button class="arrow prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="arrow next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+            <div class="dots"><span class="dot active" onclick="goToSlide(0)"></span><span class="dot" onclick="goToSlide(1)"></span><span class="dot" onclick="goToSlide(2)"></span></div>
+        </section>
         <aside class="box">
             <h2>Quick Facts</h2>
-            <p><b>Focus areas:</b> Web, Android, Cloud, Data Science</p>
-            <p><b>Website:</b> www.proazuresoft.com</p>
+            <p><b>Focus areas:</b> Web, Android, Cloud, Data Science<br><b>Website:</b> www.proazuresoft.com</p>
         </aside>
         <section class="box" id="services">
             <h2>Services</h2>
@@ -65,16 +89,11 @@
         <section class="box" id="stack">
             <h2>Tech Stack</h2>
             <dl>
-                <dt>HTML</dt>
-                <dd>Builds the structure of webpages.</dd>
-                <dt>CSS</dt>
-                <dd>Designs and styles webpages.</dd>
-                <dt>JavaScript</dt>
-                <dd>Makes websites interactive.</dd>
-                <dt>Java</dt>
-                <dd>Used for software and Android development.</dd>
-                <dt>Python</dt>
-                <dd>Used for automation, AI and data science.</dd>
+                <dt>HTML</dt><dd>Builds the structure of webpages.</dd>
+                <dt>CSS</dt><dd>Designs and styles webpages.</dd>
+                <dt>JavaScript</dt><dd>Makes websites interactive.</dd>
+                <dt>Java</dt><dd>Used for software and Android development.</dd>
+                <dt>Python</dt><dd>Used for automation, AI and data science.</dd>
             </dl>
         </section>
         <section class="box" id="media">
@@ -82,10 +101,7 @@
             <h3>Audio and Video</h3>
             <button class="btn" onclick="playBoth()">Play Audio and Video</button>
             <button class="btn btn-reset" onclick="pauseBoth()">Pause</button>
-            <audio id="audio">
-                <source src="media/proazure-intro.mp3" type="audio/mpeg">
-                Your browser does not support the audio element.
-            </audio>
+            <audio id="audio"><source src="media/proazure-intro.mp3" type="audio/mpeg"></audio>
             <video id="video" muted width="480">
                 <source src="media/proazure-intro.mp4" type="video/mp4">
                 <track kind="subtitles" src="media/proazure-intro.vtt" srclang="en" label="English" default>
@@ -128,10 +144,38 @@
         <p>&copy; 2026 ProAzure. All Rights Reserved.</p>
     </footer>
     <script>
+        // Image slider
+        var current = 0;
+        var slides = document.querySelectorAll('.slide');
+        var dots = document.querySelectorAll('.dot');
+
+        function showSlide(n) {
+            slides[current].classList.remove('active');
+            dots[current].classList.remove('active');
+            current = (n + slides.length) % slides.length;
+            slides[current].classList.add('active');
+            dots[current].classList.add('active');
+        }
+
+        function changeSlide(step) {
+            showSlide(current + step);
+        }
+
+        function goToSlide(n) {
+            showSlide(n);
+        }
+
+        // Automatic sliding every 4 seconds
+        setInterval(function () {
+            changeSlide(1);
+        }, 4000);
+
+        // Play and pause audio and video together
         function playBoth() {
             document.getElementById('audio').play();
             document.getElementById('video').play();
         }
+
         function pauseBoth() {
             document.getElementById('audio').pause();
             document.getElementById('video').pause();
