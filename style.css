@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -37,65 +41,160 @@ h3 {
     color: #864584;
 }
 
-/* Header and navigation */
-.site-header {
-    position: sticky;
+/* Full-screen video hero */
+.hero {
+    position: relative;
+    z-index: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-video {
+    position: absolute;
     top: 0;
-    z-index: 10;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Dark layer over the video so the text is easy to read */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(47, 42, 51, 0.55);
+    z-index: -1;
+}
+
+/* Navigation bar at the top of the hero */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 64px;
-    padding: 0 8%;
-    background-color: #2F2A33;
+    padding: 20px 8%;
 }
 
-.brand {
+.logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     text-decoration: none;
 }
-
-  .brand-logo {
-    height: 70px;
+.logo-img {
+    height: 50px;
+    width: auto;
 }
-
-.brand-name {
-    color: #CB99C9;
-    font-size: 24px;
+.logo span {
+    color: #864584;
+    font-size: 28px;
     font-weight: bold;
-    letter-spacing: 1px;
-    padding-bottom: 2px;
-    border-bottom: 3px solid #A856A5;
+    letter-spacing: 2px;
 }
 
-.nav a {
-    margin-left: 20px;
-    color: #EDDDED;
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #FFFFFF;
     text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
 }
 
-.nav a:hover {
+.nav-links a:hover {
     color: #CB99C9;
 }
 
-/* Hero */
-.hero {
-    padding: 90px 8%;
-    background-color: #864584;
+/* Outlined pill button, like the example */
+.nav-btn {
+    padding: 10px 22px;
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #FFFFFF;
+    color: #864584;
+}
+
+.menu-button {
+    display: none;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px 20px;
+}
+
+.hero-content h1 {
+    max-width: 900px;
+    margin: 0 0 20px 0;
+    font-size: clamp(40px, 7vw, 80px);
+    line-height: 1.1;
     color: #FFFFFF;
 }
 
-.hero h1 {
-    max-width: 700px;
-    font-size: 40px;
-}
-
-.hero p {
-    max-width: 620px;
+.hero-content p {
+    max-width: 600px;
+    margin: 0 0 30px 0;
     font-size: 18px;
     color: #EDDDED;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: #FFFFFF;
+    color: #864584;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+    outline: 1px solid #FFFFFF;
+}
+
+/* Foreground video, in front of the background video */
+.foreground-video {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 30px auto 0 auto;
+    border: 3px solid #FFFFFF;
+    border-radius: 8px;
 }
 
 /* Buttons */
@@ -112,30 +211,6 @@ button {
 
 button:hover {
     background-color: #A856A5;
-}
-
-.button {
-    display: inline-block;
-    margin-right: 10px;
-    padding: 12px 22px;
-    border: 2px solid transparent;
-    border-radius: 6px;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.button:hover {
-    opacity: 0.85;
-}
-
-.button.light {
-    background-color: #FFFFFF;
-    color: #864584;
-}
-
-.button.outline {
-    border-color: #FFFFFF;
-    color: #FFFFFF;
 }
 
 /* Text marquees */
@@ -399,45 +474,90 @@ textarea {
 
 /* Footer */
 .site-footer {
-    padding: 30px 8%;
-    text-align: center;
+    padding: 50px 8% 20px 8%;
     background-color: #2F2A33;
     color: #EDDDED;
 }
 
-.site-footer a {
-    color: #CB99C9;
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
 }
 
-/* Small screens: menu hidden until the Menu button is pressed */
-@media (max-width: 800px) {
+.site-footer h4 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.site-footer a {
+    display: block;
+    margin: 6px 0;
+    color: #CB99C9;
+    text-decoration: none;
+}
+
+.footer-brand {
+    font-size: 26px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #5C5461;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Small screens: links are hidden until the Menu button is pressed */
+@media (max-width: 1100px) {
     .menu-button {
+	.nav-btn {
+    display: none;
+	}
         display: block;
         background-color: transparent;
         border: 1px solid #CB99C9;
     }
 
-    .nav {
+    .nav-links {
         display: none;
         position: absolute;
-        top: 64px;
+        top: 100%;
         left: 0;
         right: 0;
         flex-direction: column;
+        align-items: stretch;
+        gap: 0;
         padding: 10px 8%;
         background-color: #2F2A33;
     }
 
-    .nav.open {
+    .nav-links.open {
         display: flex;
     }
 
-    .nav a {
-        margin: 10px 0;
+    .nav-links a {
+        padding: 10px 0;
     }
 
-    h1 {
-        font-size: 30px;
+    .logo-img {
+        height: 45px;
+    }
+
+    .logo span {
+        font-size: 22px;
+    }
+
+    .nav-btn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
     }
 
     .slider {
@@ -447,4 +567,8 @@ textarea {
     .row img {
         width: 100%;
     }
-}s
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
